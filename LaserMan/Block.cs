@@ -1,0 +1,30 @@
+﻿namespace LaserMan
+{
+    public enum Block : byte
+    {
+        Floor,
+        Crate,
+        StrongCrate,
+        WeakCrate,
+        Wall,
+        LaserLeft,
+        LaserRight,
+        LaserUp,
+        LaserDown,
+        StrongLaserLeft,
+        StrongLaserRight,
+        StrongLaserUp,
+        StrongLaserDown,
+        WeakLaserLeft,
+        WeakLaserRight,
+        WeakLaserUp,
+        WeakLaserDown,
+        Pit,
+        Ice,
+        Exit,
+        SilverBotLeftUp,
+        SilverBotRightUp,
+        SilverBotLeftDown,
+        SilverBotRightDown
+    }
+}
